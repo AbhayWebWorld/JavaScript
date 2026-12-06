@@ -1,9 +1,10 @@
 console.log("This is my work line after a very long time")
 
-var a = 45;
-var b = 50;
-var c = 65;
-var d = 95;
+let a = 45;
+let b = 50;
+// let b = 78;   let can't be use again within the same scope, it will give an error
+let c = 65;
+let d = 95;
 // {
 //     var b = 420  yahan pr agar hum var use  toh karenge toh har baar console.log likhne pr block {}
 // ke andar ki value print hogi but agar hum let use karenge toh block ke bahar ki value print hogi
@@ -11,7 +12,11 @@ var d = 95;
 // }
 
 {
-    let b = 1000;
+    let b = 1000;  
+    //  block ke andar ki value print hogi
     console.log(b);
 }
 console.log(b);
+
+
+const author = "Abhay The Future CEO of Nvidia"; // const variable cannot be reassigned

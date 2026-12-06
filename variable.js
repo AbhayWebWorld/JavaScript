@@ -1,4 +1,5 @@
 console.log("this is my first sentence of Java Scriot code");
+
 let a = 97
 console.log(a);
 a = "Abhay" // abhay is a string

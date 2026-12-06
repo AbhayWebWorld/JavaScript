@@ -12,9 +12,10 @@ let d = 95;
 // }
 
 {
+    let a = 900
     let b = 1000;  
     //  block ke andar ki value print hogi
-    console.log(b);
+    console.log(b + a);
 }
 console.log(b);
 

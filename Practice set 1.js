@@ -42,3 +42,26 @@ let y = 20;
 
 x = 30;
 console.log(x +y);
+
+const meaning = {
+    appreciate: "To admire someone",
+    brave: "Showing courage",
+    ancient: "very old",
+}
+meaning.brave = "having courage";
+
+console.log(meaning.brave);
+
+
+const student = {
+    name: "Abhay",
+    marks :70
+};
+
+student.marks = 95;
+student.name = "Rahul";
+console.log(student.marks);
+console.log(student.name);
+
+
+//Difficult 

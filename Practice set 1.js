@@ -64,4 +64,13 @@ console.log(student.marks);
 console.log(student.name);
 
 
-//Difficult 
+//Difficult //
+ const bacche = {
+    name: "Abhay",
+    age : 16,
+    class : 9,
+    school: "STS School",
+ }
+
+ console.log(bacche.age);
+ console.log(bacche.school);

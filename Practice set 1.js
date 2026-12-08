@@ -7,3 +7,26 @@ console.log(a + b)
 // Question 2//
 
 console.log(typeof (a + b))
+
+//Question 3//
+
+const a1 = {
+    name: "Abhay",
+    section: 1,
+    isPrincipal: false
+}
+// a1 = 45
+
+//Question 4//
+a1['friend'] = "Shamoon"
+a1['friend'] = "Khala"
+console.log(a1)
+
+//Question 5//
+const dict = {
+    appreciate: "To admire someone for their good work",
+    admire: "To respect someone for their good work",
+    respect: "To look up to someone for their good work",
+}
+
+console.log(dict.respect)

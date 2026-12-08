@@ -4,3 +4,6 @@ let a = "Abhay"
 let b = 6
 console.log(a + b)
 
+// Question 2//
+
+console.log(typeof (a + b))

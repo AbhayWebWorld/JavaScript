@@ -30,3 +30,15 @@ const dict = {
 }
 
 console.log(dict.respect)
+
+//some other//
+
+let age = 16;
+age = 17;
+console.log(age);
+
+let x = 10;
+let y = 20;
+
+x = 30;
+console.log(x +y);

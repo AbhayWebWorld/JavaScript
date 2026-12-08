@@ -14,7 +14,7 @@ console.log(typeof a, typeof b, typeof c, typeof d, typeof e); //kisi bhi variab
 // }
 
 {
-    let a = 900
+    let a = 900;
     let b = 1000;  
     //  block ke andar ki value print hogi
     console.log(b + a);

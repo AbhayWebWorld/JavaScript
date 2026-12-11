@@ -39,29 +39,106 @@ console.log(meow)
 // let x = 6;    //both are equal in number situation but not in the type of string so === show it false and == show it true
 // let y = "6";
 
-let x = 5;
-let y = 7;
+// let x = 5;
+// let y = 7;
 
-console.log(x == y)
-console.log(x != y)
-console.log(x === y)
-console.log(x !== y)
- console.log(x > y)
- console.log(x < y)
-console.log(x >= y)
-console.log(x <= y)
+// console.log(x == y)
+// console.log(x != y)
+// console.log(x === y)
+// console.log(x !== y)
+//  console.log(x > y)
+//  console.log(x < y)
+// console.log(x >= y)
+// console.log(x <= y)
    
 
 // logical OPerators
 
 let k = 5;
 let m = 6;
-console.log(k<m && k==5)
+console.table([
+  k < m && k == 5,
+  k > m && k == 5,
+  k > m && k == 0,
+  k < m && k == 8
+]);
 
 
+// //1. AND Operator (&&)
+// Rule: Dono conditions TRUE honi chahiye, tabhi result TRUE aayega.
+// Condition 1	Condition 2	Result
+// TRUE	TRUE =	TRUE
+// TRUE	FALSE =	FALSE
+// FALSE	TRUE =	FALSE
+// FALSE	FALSE =	FALSE
+
+// Yaad rakho: AND mein ek bhi FALSE hua toh result FALSE.//
+
+let o = 5;
+let n = 6;
+
+console.table([ o < n || o == 5,
+                o > n || o == 5,
+                o > n || o == 0, 
+                o < n || o == 8 ])
 
 
+// 2. OR Operator (||)
+// Rule: Dono conditions mein se koi ek TRUE honi chahiye,
+// tabhi result TRUE aayega.
 
+// Condition 1    Condition 2    Result
+// TRUE           TRUE           TRUE
+// TRUE           FALSE          TRUE
+// FALSE          TRUE           TRUE
+// FALSE          FALSE          FALSE
+
+// Yaad rakho: OR mein ek bhi condition TRUE hui toh result TRUE.
+
+
+// # **3. NOT Logical Operator (**`!`**)**
+
+// **Meaning:** NOT operator kisi bhi condition ke result ko reverse (ulta) kar deta hai.
+
+// **Rule:**
+
+// - TRUE ko FALSE bana deta hai.
+// - FALSE ko TRUE bana deta hai.
+
+// ### **1. Truth Table**
+
+// | Condition | NOT (`!`) Result |
+// | --------- | ---------------- |
+// | TRUE      | FALSE            |
+// | FALSE     | TRUE             |
+
+// ### **2. Example**
+
+// ```
+let l = 5;
+let u = 6;
+
+console.log(!(l < u));
+console.log(!(l > u));
+console.log(!(l == 5));
+console.log(!(l == 0));
+// ```
+
+// ### **3. Output Table**
+
+// | Code        | Original Condition | Result |
+// | ----------- | ------------------ | ------ |
+// | `!(l < u)`  | TRUE               | FALSE  |
+// | `!(l > u)`  | FALSE              | TRUE   |
+// | `!(l == 5)` | TRUE               | FALSE  |
+// | `!(l == 0)` | FALSE              | TRUE   |
+
+// ### **4. Yaad Rakho**
+
+// - `!true` = `false`
+// - `!false` = `true`
+
+// **NOT (**`!`**) operator condition ke result ko ulta kar deta hai.**
 
 
 

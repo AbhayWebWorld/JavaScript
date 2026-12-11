@@ -74,3 +74,19 @@ console.log(student.name);
 
  console.log(bacche.age);
  console.log(bacche.school);
+
+
+ //Question 6//
+ const student1 ={
+    name: "Abhay",
+    Age: 16,
+    marks: 75,
+ }
+
+ student1.marks= 95;
+ student1.name = "Rahul";
+ student1.Age = 17;
+ console.table([student1.marks, student1.name, student1.Age]);
+ console.log(typeof (student1.marks));
+
+

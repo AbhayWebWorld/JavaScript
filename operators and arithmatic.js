@@ -39,17 +39,17 @@ console.log(meow)
 // let x = 6;    //both are equal in number situation but not in the type of string so === show it false and == show it true
 // let y = "6";
 
-// let x = 5;
-// let y = 7;
+let x = 5;
+let y = 7;
 
-// console.log(x == y)
-// console.log(x != y)
-// console.log(x === y)
-// console.log(x !== y)
-//  console.log(x > y)
-//  console.log(x < y)
-// console.log(x >= y)
-// console.log(x <= y)
+console.log(x == y)
+console.log(x != y)
+console.log(x === y)
+console.log(x !== y)
+ console.log(x > y)
+ console.log(x < y)
+console.log(x >= y)
+console.log(x <= y)
    
 
 // logical OPerators
